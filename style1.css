@@ -14,7 +14,7 @@ body{
      font-size: 12px;
      position: sticky;
      top: 0px;
-     height: 80px;
+    
      
     }
 /* cro */
@@ -132,6 +132,7 @@ body{
      padding-bottom: 30px;
      line-height: 22px;
      margin-top: 20px;
+     width: 56%;
 }
 .tet img{
     border-radius: 10px;
@@ -189,9 +190,85 @@ margin-left: 220px;
 margin-top: 20px;
 
 }
-@media(min-width:480px)and(max-width:820px){
-    .icon1{
-       position: relative;
-       z-index: 100;
+@media screen and (max-width:480px) {
+    *{
+        margin-top: 0px;
+        margin-bottom: 0px;
     }
+    .nav{
+        display: block;
+        
+        
+    }
+    .searchbar{
+        padding-top: 0px;
+    }
+   
+    .searchbar input{
+           width: 200px;
+           height: 1px;
+           margin-left: 20px;
+    }
+    .icon{
+       padding: 0px;
+       margin-left: 50px;
+        
+         
+    }
+    .imag img{
+        height: 150px;
+        /* width: 500px; */
+    }
+    .tet{
+        
+        padding: 0px;
+    }
+    .tet h2{
+        font-size: 15px;
+        margin-left: 20px;
+    }
+    
+    .tet p{
+        font-size: 11px;
+        width: 100%;
+          line-height: 12px;
+            margin-left: 20px;
+    }
+    .game{
+        
+        padding: 0px;
+ }
+ .container{
+    margin: 0px;
+ }
+ .ing{
+    padding: 0px;
+ }
+ .mar{
+    display: block;
+}
+.mar img{
+    height: 200px;
+    width: 400px;
+}
+.more{
+    display:block;
+}
+.more img{
+     height: 200px;
+    width: 400px;
+}
+.mad{
+    display: block;
+    margin-left: 20px;
+    
+}
+.rad{
+     margin-left: 20px;
+     width: 300px;
+     margin-top: 20px;
+}
+.rad p{
+    width: 200px;
+}
 }
